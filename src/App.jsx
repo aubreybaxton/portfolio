@@ -22,8 +22,8 @@ function App() {
           </p>
           <p className="text-fuchsia-500 text-xl"> Building Web App </p>
           <div className="dark:text-blue-600 rounded-2xl hover:scale-105">
-            <div className="text-2xl border-2">
-              <CiLocationOn  className="items-center"/>
+            <div className="text-2xl flex justify-center items-center border-2">
+              <CiLocationOn  className="items-center mr-3"/>
               <span>Delhi, INDIA</span>
             </div>
           </div>
